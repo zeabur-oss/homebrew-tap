@@ -1,7 +1,7 @@
 # Written by scripts/homebrew.ts in zeabur-oss/zeabur for each release; do not edit.
 cask "zeabur-desktop" do
-  version "0.3.4"
-  sha256 "4b25adbf0e1d6f5a7d639f601449c308e97b300d3b096c3bd67fda91bd5ba28c"
+  version "0.3.5"
+  sha256 "df60910b9b0329dff77e1bdb40a5d2e9e30c05af077a9f925d0420afb06f28ea"
 
   url "https://github.com/zeabur-oss/zeabur/releases/download/v#{version}/zeabur-desktop-v#{version}-darwin-arm64.dmg"
   name "Zeabur Desktop"
