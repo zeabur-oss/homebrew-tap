@@ -10,20 +10,20 @@ class Zeaburctl < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.5/zeaburctl-v0.3.5-darwin-arm64.tar.gz"
-      sha256 "3f39a942cc34b696e6eba170c97847eb8b779209a5f68c7754f7c72bc9b39f56"
+      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.6/zeaburctl-v0.3.6-darwin-arm64.tar.gz"
+      sha256 "d7e992ce390de614f5d0397f834c6f98159519661d3fc6e86ae1812ac22f2fb4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.5/zeaburctl-v0.3.5-linux-amd64.tar.gz"
-      sha256 "f3a8e78b41b781ebcc413ddcd6194d0e155eb2aa68b402af805d19264573ee27"
+      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.6/zeaburctl-v0.3.6-linux-amd64.tar.gz"
+      sha256 "0e91bc50b9abc9e6f56e8b2fd3fe28a35067853b763c58f5d1fc35c44e3cf5d8"
     end
 
     on_arm do
-      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.5/zeaburctl-v0.3.5-linux-arm64.tar.gz"
-      sha256 "ffcde5ef835b2739e749e55b7da487a31c78b41181a3f9f194c717248e8255e2"
+      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.6/zeaburctl-v0.3.6-linux-arm64.tar.gz"
+      sha256 "5535ced0edba2acb312858dbbe8985c1ca7ac4bee2623d189514c39dcb893bb8"
     end
   end
 
