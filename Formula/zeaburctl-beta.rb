@@ -10,8 +10,8 @@ class ZeaburctlBeta < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/zeabur-oss/zeabur/releases/download/v0.3.0-beta.5/zeaburctl-v0.3.0-beta.5-darwin-arm64.tar.gz"
-      sha256 "a405e2bcefd6b91c39c469480f0e69e3de0e693a9ddcd436866e8a111343a6dd"
+      url "https://github.com/zeabur-oss/zeabur/archive/refs/tags/v0.3.11.tar.gz"
+      sha256 "9fc55c884814b81662a87a2b82afe3517a59f90c74d6cd572ccca4aa3fa3984e"
     end
   end
 
